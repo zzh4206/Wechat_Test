@@ -42,8 +42,8 @@
     "@deepseek-ai/schemastery": "^3.18.2"
   },
   "devDependencies": {
-    "typescript": "^7.0.2",
-    "@types/node": "^26.6.6"
+    "typescript": "^7.1.2",
+    "@types/node": "^26.6.12"
   },
   "dsh": {
     "bundle": {
